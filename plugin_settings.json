@@ -1,0 +1,10 @@
+{
+  "Фигурный коллаж": {
+    "shape": 0,
+    "canvas_size": 2000,
+    "padding": 2,
+    "smooth_sigma": 1.5,
+    "bg_mode": 0,
+    "bg_custom_color": "#000000"
+  }
+}

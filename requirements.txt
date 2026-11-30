@@ -1,0 +1,13 @@
+numpy==2.4.6
+opencv_python==4.13.0.92
+Pillow==12.2.0
+PyQt5==5.15.11
+pyqt5_sip==12.18.0
+python_vlc==3.0.21203
+scipy~=1.18.0rc1
+torch==2.8.0
+transformers==5.8.0
+WMI==1.5.1
+opencv-python~=4.13.0.92
+mysql-connector-python~=9.7.0
+matplotlib~=3.10.9

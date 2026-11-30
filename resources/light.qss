@@ -1,0 +1,792 @@
+/* ===== ОСНОВА ===== */
+QWidget {
+    background-color: #f5f6f8;
+    color: #1e1e1e;
+    font-family: Segoe UI, Arial;
+    font-size: 13px;
+}
+/* верхняя панель */
+QWidget#titlebar {
+    background-color: #ffffff;
+    border-bottom: 1px solid #e0e0e0;
+}
+
+/* кнопки */
+QPushButton#title_btn,
+QPushButton#win_btn {
+    background-color: transparent;
+    color: #1e1e1e;
+    border: none;
+}
+
+QPushButton#title_btn:hover,
+QPushButton#win_btn:hover {
+    background-color: #eaeaea;
+    border-radius: 5px;
+}
+
+QPushButton#close_btn {
+    border: none;
+    outline: none;
+    background: transparent;
+}
+QPushButton#close_btn:focus {
+    outline: none;
+    border: none;
+}
+QPushButton#close_btn:hover {
+    background-color: #e81123;
+    border: none;
+}
+
+/* ===== ПАНЕЛИ / КАРТОЧКИ ===== */
+QFrame {
+    background-color: #ffffff;
+    border-radius: 6px;
+}
+
+/* ===== КНОПКИ ===== */
+QPushButton {
+    font-size: 13px;
+    font-weight: 500;
+    padding: 6px 10px;
+    border-radius: 6px;
+
+    background-color: #ffffff;
+    color: #1e1e1e;
+    border: 1px solid #d0d5db;
+}
+
+QPushButton:hover {
+    background-color: #f0f2f5;
+    border: 1px solid #b8c0cc;
+}
+
+QPushButton:pressed {
+    background-color: #e6e9ee;
+    border: 1px solid #aab4c0;
+}
+
+QPushButton:disabled {
+    background-color: #f5f5f5;
+    color: #999;
+    border: 1px solid #ddd;
+}
+
+/* ===== АКЦЕНТНАЯ КНОПКА ===== */
+QPushButton#primary {
+    background-color: #3d8bfd;
+    color: white;
+    border: none;
+}
+
+QPushButton#primary:hover {
+    background-color: #5aa0ff;
+}
+
+QPushButton#primary:pressed {
+    background-color: #2f6fd1;
+}
+
+/* ===== СПИСОК ===== */
+QListWidget {
+    background-color: #ffffff;
+    border: 1px solid #d9dde3;
+    padding: 4px;
+}
+
+QListWidget::item {
+    padding: 6px;
+}
+
+QListWidget::item:hover {
+    background-color: #f3f6fa;
+}
+
+QListWidget::item:selected {
+    background-color: #3d8bfd;
+    color: white;
+}
+
+/* ===== LABEL ===== */
+QLabel {
+    font-size: 13px;
+    border: none;
+    background: transparent;
+}
+
+/* ===== SPINBOX ===== */
+QSpinBox {
+    background-color: #ffffff;
+    border: 1px solid #d0d5db;
+    padding: 4px;
+    border-radius: 4px;
+}
+
+/* ===== COMBOBOX ===== */
+QComboBox {
+    background-color: #ffffff;
+    border: 1px solid #d0d5db;
+    padding: 4px;
+    border-radius: 4px;
+}
+
+/* ===== CHECKBOX ===== */
+QCheckBox {
+    spacing: 6px;
+    color: #1e1e1e;
+}
+/* Заголовок в titlebar */
+QLabel#title_label {
+    background-color: transparent;
+    color: black;
+    font-size: 20px;
+    font-weight: bold;
+    border: none;
+}
+/* ===== SCROLLBAR (важно, иначе выбивается стиль) ===== */
+QScrollBar:vertical {
+    background: #f0f2f5;
+    width: 10px;
+    border-radius: 5px;
+}
+
+QScrollBar::handle:vertical {
+    background: #c7ccd6;
+    border-radius: 5px;
+}
+
+QScrollBar::handle:vertical:hover {
+    background: #aeb6c2;
+}
+
+QSlider {
+    border: none;
+    background: transparent;
+}
+
+QSlider::groove:horizontal {
+    border: none;
+    height: 6px;
+    background: #555;   /* или любой цвет */
+    border-radius: 3px;
+}
+
+QSlider::handle:horizontal {
+    background: #3d8bfd;
+    width: 12px;
+    margin: -4px 0; /* чтобы центрировался */
+    border-radius: 6px;
+}
+QLabel#page_title {
+    font-size: 18px;
+    font-weight: bold;
+}
+
+QLabel#section_label {
+    font-size: 14px;
+    color: #555;
+}
+
+QFrame#card {
+    background-color: #ffffff;
+    border-radius: 8px;
+    padding: 10px;
+    border: 1px solid #e2e6ea;
+}
+QFrame#card QLabel {
+    background: transparent;
+}
+QLabel#plugin_info {
+    color: #1e1e1e;
+}
+
+QLabel#plugin_info .plugin-title {
+    font-size: 18px;
+    font-weight: bold;
+    color: #000000;
+}
+
+QLabel#plugin_info .plugin-meta {
+    font-size: 16px;
+    color: #black;
+}
+
+QLabel#plugin_info .plugin-desc {
+    font-size: 16px;
+    color: #black;
+    margin-top: 4px;
+}
+
+QLabel#plugin_desc {
+    background-color: #ffffff;
+    border-radius: 6px;
+    padding: 10px;
+    color: #555555;
+    font-size: 13px;
+    border: 1px solid #e2e6ea;
+}
+
+QLabel#plugin_description {
+    background-color: #ffffff;
+    border-radius: 8px;
+    padding: 10px;
+    border: 1px solid #e2e6ea;
+}
+
+QLabel#plugin_description .plugin_title {
+    font-size: 16px;
+    font-weight: bold;
+    color: #1e1e1e;
+}
+
+QLabel#plugin_description .plugin_meta {
+    font-size: 13px;
+    color: #666;
+}
+
+QLabel#plugin_description .plugin_desc {
+    font-size: 14px;
+    color: #444;
+    margin-top: 5px;
+}
+
+/* ===== ФОРМА ПАРАМЕТРОВ (КАРТОЧКА) ===== */
+QFrame#card QLabel {
+    font-size: 16px;          /* метки параметров */
+}
+
+QFrame#card QSpinBox,
+QFrame#card QDoubleSpinBox,
+QFrame#card QComboBox,
+QFrame#card QLineEdit,
+QFrame#card QCheckBox {
+    font-size: 16px;          /* поля ввода */
+}
+
+QListWidget {
+    font-size: 16px;
+}
+
+/* ===== SCROLLAREA ===== */
+QScrollArea {
+    border: none;
+    background-color: #f5f6f8;
+}
+
+QScrollArea > QWidget > QWidget {
+    background-color: #f5f6f8;
+}
+
+QScrollBar:vertical {
+    background: #f0f2f5;
+    width: 10px;
+    border-radius: 5px;
+}
+
+QScrollBar::handle:vertical {
+    background: #c7ccd6;
+    border-radius: 5px;
+    min-height: 20px;
+}
+
+QScrollBar::handle:vertical:hover {
+    background: #aeb6c2;
+}
+
+QScrollBar::add-line:vertical,
+QScrollBar::sub-line:vertical {
+    height: 0px;
+}
+
+QScrollBar:horizontal {
+    background: #f0f2f5;
+    height: 10px;
+    border-radius: 5px;
+}
+
+QScrollBar::handle:horizontal {
+    background: #c7ccd6;
+    border-radius: 5px;
+    min-width: 20px;
+}
+
+QScrollBar::handle:horizontal:hover {
+    background: #aeb6c2;
+}
+
+QScrollBar::add-line:horizontal,
+QScrollBar::sub-line:horizontal {
+    width: 0px;
+}
+
+QLabel#plugins_info_label {
+    background-color: #ffffff;
+    color: #black;
+}
+
+/* ===== ДИАЛОГ О ПЛАГИНАХ ===== */
+QLabel#plugins_info_label {
+    background-color: #ffffff;
+    color: #1e1e1e;
+}
+
+QLabel#plugins_info_label .plugin-card {
+    margin-bottom: 15px;
+    padding: 10px;
+    background-color: #f5f6f8;
+    border-radius: 5px;
+    border: 1px solid #e2e6ea;
+}
+
+QLabel#plugins_info_label .plugin-version {
+    color: #666;
+}
+
+QLabel#plugins_info_label .plugin-author {
+    color: #555;
+    font-size: 12px;
+}
+
+QLabel#plugins_info_label .plugin-desc {
+    color: #444;
+    font-size: 12px;
+    margin-top: 5px;
+}
+
+/* ===== ДИАЛОГ О ПРОГРАММЕ ===== */
+QMessageBox#aboutDialog {
+    background-color: #ffffff;
+}
+
+QMessageBox#aboutDialog QLabel {
+    color: #1e1e1e;
+    min-width: 400px;
+}
+
+QMessageBox#aboutDialog QPushButton {
+    background-color: #ffffff;
+    color: #1e1e1e;
+    border: 1px solid #d0d5db;
+    padding: 8px 20px;
+    border-radius: 5px;
+}
+
+QMessageBox#aboutDialog QPushButton:hover {
+    background-color: #f0f2f5;
+    border: 1px solid #b8c0cc;
+}
+
+QLabel#videoInfoPanel {
+    background-color: #ffffff;
+    color: #1e1e1e;
+    font-size: 14px;
+    padding: 8px 12px;
+    border-radius: 6px;
+    margin-bottom: 5px;
+    border: 1px solid #e0e0e0;
+}
+
+/* ===== КОЛЛАЖ - ПРОСМОТР (ШАГ 3) ===== */
+QScrollArea#collage_scroll_area {
+    background-color: #ffffff;
+    border: 2px solid #e2e6ea;
+    border-radius: 8px;
+}
+
+QLabel#collage_image_label {
+    background-color: #f5f6f8;
+    border: none;
+    padding: 0px;
+}
+
+QLabel#collage_size_label {
+    color: #666;
+    font-size: 12px;
+}
+
+QLabel#collage_zoom_label {
+    color: #666;
+    font-size: 12px;
+}
+
+QPushButton#collage_tool_btn {
+    background-color: #ffffff;
+    color: #1e1e1e;
+    border: 1px solid #d0d5db;
+    border-radius: 5px;
+    padding: 6px 12px;
+    font-weight: bold;
+}
+
+QPushButton#collage_tool_btn:hover {
+    background-color: #f0f2f5;
+    border: 1px solid #b8c0cc;
+}
+
+QPushButton#collage_tool_btn:pressed {
+    background-color: #e6e9ee;
+    border: 1px solid #aab4c0;
+}
+
+QCheckBox#collage_fit_checkbox {
+    color: #1e1e1e;
+}
+
+QProgressBar#collage_save_progress {
+    border: 1px solid #e2e6ea;
+    border-radius: 5px;
+    text-align: center;
+    background-color: #ffffff;
+}
+
+QProgressBar#collage_save_progress::chunk {
+    background-color: #4c9f70;
+    border-radius: 4px;
+}
+
+/* ===== THUMBNAIL BUTTONS ===== */
+QPushButton[thumbButton="true"] {
+    border: 1px solid #d0d5db;
+    background: #ffffff;
+    padding: 0px;
+    border-radius: 4px;
+}
+
+QPushButton[thumbButton="true"]:hover {
+    border: 1px solid #3d8bfd;
+}
+
+/* ===== HOVER PREVIEW ===== */
+QLabel[hoverPreview="true"] {
+    background: #ffffff;
+    border: 2px solid #3d8bfd;
+    border-radius: 8px;
+    padding: 4px;
+    color: #1e1e1e;
+}
+
+/* ===== COLOR PICKER BUTTON ===== */
+QPushButton[colorPicker="true"] {
+    border: 2px solid #d0d5db;
+    border-radius: 6px;
+    padding: 6px;
+    color: #1e1e1e;
+    font-weight: bold;
+}
+
+/* ===== COLLAGE VIEW ===== */
+QGraphicsView[collageView="true"] {
+    background: #f5f6f8;
+    border: 1px solid #d0d5db;
+    border-radius: 10px;
+}
+
+/* ===== PROPERTIES PANEL ===== */
+QStackedWidget[propertiesPanel="true"] {
+    background: #ffffff;
+    border: 1px solid #d0d5db;
+    border-radius: 8px;
+}
+
+/* ===== STATUS BAR ===== */
+QLabel[statusBar="true"] {
+    color: #666;
+    padding: 4px;
+}
+
+/* ===== COLLAGE TOOLBAR ===== */
+QWidget[collageToolbar="true"] {
+    background: #f5f6f8;
+}
+
+QToolButton[collageToolBtn="true"] {
+    background: #ffffff;
+    border: 1px solid #d0d5db;
+    border-radius: 8px;
+    font-size: 18px;
+}
+
+QToolButton[collageToolBtn="true"]:hover {
+    border: 1px solid #3d8bfd;
+}
+
+QToolButton[collageToolBtn="true"]:checked {
+    background: #e3f2fd;
+    border: 1px solid #3d8bfd;
+}
+
+/* ===== СТИЛИ ДЛЯ STYLES_PAGE.PY ===== */
+
+/* Заголовок страницы */
+QLabel#page_title {
+    font-size: 18px;
+    font-weight: bold;
+}
+
+/* Заголовок секции */
+QLabel#section_label {
+    font-size: 18px;
+    color: #555555;
+}
+
+/* Карточка */
+QFrame#card {
+    background-color: #ffffff;
+    border-radius: 8px;
+    padding: 10px;
+    border: 1px solid #e2e6ea;
+}
+
+QFrame#card QLabel {
+    background: transparent;
+}
+
+/* Информация о плагине */
+QLabel#plugin_info {
+    color: #1e1e1e;
+}
+
+QLabel#plugin_info .plugin-title {
+    font-size: 18px;
+    font-weight: bold;
+    color: #000000;
+}
+
+QLabel#plugin_info .plugin-meta {
+    font-size: 18px;
+    color: #666666;
+}
+
+QLabel#plugin_info .plugin-desc {
+    font-size: 18px;
+    color: #444444;
+    margin-top: 4px;
+}
+
+/* Пустой список */
+QLabel[emptyLabel="true"] {
+    color: #888;
+    font-size: 18px;
+    padding: 40px;
+}
+
+/* Кнопка "Расширенные настройки" */
+QPushButton:checked {
+    background-color: #e3f2fd;
+    border-color: #3d8bfd;
+    color: #1e1e1e;
+}
+
+/* Форма параметров в карточке */
+QFrame#card QLabel {
+    font-size: 18px;
+}
+
+QFrame#card QSpinBox,
+QFrame#card QDoubleSpinBox,
+QFrame#card QComboBox,
+QFrame#card QLineEdit,
+QFrame#card QCheckBox {
+    font-size: 18px;
+}
+
+/* Список плагинов */
+QListWidget {
+    font-size: 18px;
+}
+
+/* QTabWidget для вкладок */
+QTabWidget::pane {
+    border: 1px solid #e2e6ea;
+    background-color: #f5f6f8;
+}
+
+QTabBar::tab {
+    background-color: #ffffff;
+    border: 1px solid #e2e6ea;
+    padding: 8px 16px;
+    margin-right: 2px;
+    color: #1e1e1e;
+}
+
+QTabBar::tab:selected {
+    background-color: #3d8bfd;
+    color: white;
+    border-color: #3d8bfd;
+}
+
+QTabBar::tab:hover {
+    background-color: #f0f2f5;
+}
+
+/* ===== ДОПОЛНЕНИЯ ДЛЯ WIZARD PAGE (светлая тема) ===== */
+
+/* Метка максимального количества кадров */
+QLabel#maxFramesLabel {
+    color: #666;
+    font-weight: bold;
+}
+
+/* Информационная метка */
+QLabel#infoLabel {
+    color: #3d8bfd;
+}
+
+/* Метка количества выбранных кадров (превышение лимита) */
+QLabel[overLimit="true"] {
+    color: #d32f2f;
+    font-weight: bold;
+}
+
+/* Панель инструментов коллажа */
+QWidget#profToolbar {
+    background: #f5f6f8;
+    border-right: 1px solid #e0e0e0;
+}
+
+/* Заголовок секции в тулбаре */
+QLabel.profSectionTitle {
+    color: #666;
+    font-size: 9px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    padding: 4px 8px 2px 8px;
+    margin-top: 8px;
+    background: transparent;
+}
+
+/* Кнопка инструмента в тулбаре */
+QToolButton.profToolBtn {
+    background: transparent;
+    border: 1px solid transparent;
+    border-radius: 6px;
+    color: #1e1e1e;
+    font-size: 10px;
+    padding: 4px 2px;
+    margin: 1px 4px;
+    qproperty-iconSize: 20px;
+}
+
+QToolButton.profToolBtn::menu-indicator {
+    image: none;
+}
+
+QToolButton.profToolBtn:hover {
+    background: #eaeaea;
+    border-color: #c0c0c0;
+}
+
+QToolButton.profToolBtn:checked {
+    background: #e3f2fd;
+    border-color: #3d8bfd;
+    color: #1e1e1e;
+}
+
+/* Разделитель в тулбаре */
+QFrame.profSeparator {
+    background: #e0e0e0;
+    max-width: 1px;
+    min-width: 1px;
+    margin: 6px 12px;
+}
+
+/* Кнопка выбора цвета */
+QPushButton[colorPicker="true"] {
+    border: 2px solid #d0d5db;
+    border-radius: 6px;
+    padding: 6px 12px;
+    text-align: center;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+QPushButton[colorPicker="true"]:hover {
+    border-color: #3d8bfd;
+}
+
+QPushButton[colorPicker="true"]:pressed {
+    border-color: #2f6fd1;
+}
+
+/* Графическое представление коллажа */
+QGraphicsView[collageView="true"] {
+    background: #f5f6f8;
+    border: 1px solid #d0d5db;
+    border-radius: 10px;
+}
+
+/* Кнопки инструментов коллажа */
+QPushButton#collage_tool_btn {
+    background-color: #ffffff;
+    color: #1e1e1e;
+    border: 1px solid #d0d5db;
+    border-radius: 5px;
+    padding: 6px 12px;
+    font-weight: bold;
+}
+
+QPushButton#collage_tool_btn:hover {
+    background-color: #f0f2f5;
+    border: 1px solid #b8c0cc;
+}
+
+QPushButton#collage_tool_btn:pressed {
+    background-color: #e6e9ee;
+    border: 1px solid #aab4c0;
+}
+
+/* Чекбокс автомасштаба */
+QCheckBox#collage_fit_checkbox {
+    color: #1e1e1e;
+}
+
+/* Прогресс-бар сохранения */
+QProgressBar#collage_save_progress {
+    border: 1px solid #e2e6ea;
+    border-radius: 5px;
+    text-align: center;
+    background-color: #ffffff;
+}
+
+QProgressBar#collage_save_progress::chunk {
+    background-color: #4c9f70;
+    border-radius: 4px;
+}
+
+/* Метки размера коллажа и масштаба */
+QLabel#collage_size_label {
+    color: #666;
+    font-size: 12px;
+}
+
+QLabel#collage_zoom_label {
+    color: #666;
+    font-size: 12px;
+}
+
+/* Миниатюры кадров */
+QPushButton[thumbButton="true"] {
+    border: 1px solid #d0d5db;
+    background: #ffffff;
+    padding: 0px;
+    border-radius: 4px;
+}
+
+QPushButton[thumbButton="true"]:hover {
+    border: 1px solid #3d8bfd;
+}
+
+/* Панель свойств */
+QStackedWidget[propertiesPanel="true"] {
+    background: #ffffff;
+    border: 1px solid #d0d5db;
+    border-radius: 8px;
+}
+
+/* Статус-бар */
+QLabel[statusBar="true"] {
+    color: #666;
+    padding: 4px;
+}
